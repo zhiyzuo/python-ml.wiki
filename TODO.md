@@ -4,7 +4,7 @@ ___
 
 ## Data Structure
 
-See [Data.py](https://github.com/zhiyzuo/python-ml/blob/master/Data.py) for more details.
+See [data.py](https://github.com/zhiyzuo/python-ml/blob/master/data.py) for more details.
 
 * **Vector**
 
@@ -38,5 +38,5 @@ See [helpers](https://github.com/zhiyzuo/python-ml/tree/master/helpers) for more
 
 * **Error Class**
 
-    See [Error.py](https://github.com/zhiyzuo/python-ml/blob/master/helpers/Error.py). Error class defines all the Error types that can be raised.
+    See [exceptions.py](https://github.com/zhiyzuo/python-ml/blob/master/helpers/exceptions.py). Error class defines all the Error types that can be raised.
 
