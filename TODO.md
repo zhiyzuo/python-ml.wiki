@@ -2,17 +2,9 @@
 
 ___
 
-## Data Structure
+## Data Structure: Make use of [Numpy](http://www.numpy.org/) and [Scipy](http://scipy.org/) for basic types
 
 See [data.py](https://github.com/zhiyzuo/python-ml/blob/master/pyml/data.py) for more details.
-
-* **Vector**
-
-    Use vectors to represent a column in datasets. 
-
-* **Matrix**
-
-    Extension for Vector class: multiple vectors.
 
 * **Feature**
 
