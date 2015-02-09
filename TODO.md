@@ -1,10 +1,20 @@
 # python-ml TODO
 
+__
+
+## Package Directory:
+
+This means file organization and choice of algorithms to include.
+
+Present: classifiers; clustering; helpers; graph.
+
 ___
 
-## Data Structure: Make use of [Numpy](http://www.numpy.org/) and [Scipy](http://scipy.org/) for basic types
+## Data Structure: 
 
 See [data.py](https://github.com/zhiyzuo/python-ml/blob/master/pyml/data.py) for more details.
+
+(Make use of [Numpy](http://www.numpy.org/) and [Scipy](http://scipy.org/) for basic types)
 
 * **Feature**
 
