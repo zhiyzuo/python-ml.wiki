@@ -28,11 +28,9 @@ ___
 
 ## Helper Functions
     
-See [helpers](https://github.com/zhiyzuo/python-ml/tree/master/pyml/helpers) for more details. 
+See [utils](https://github.com/zhiyzuo/python-ml/tree/master/pyml/utils) for more details. 
 
-* **Basic Math/Stat Operations**
-
-    See [operations.py](https://github.com/zhiyzuo/python-ml/blob/master/pyml/helpers/operations.py). This includes computing the arithmetic mean (average), standard deviation, variation of given data, etc.
+(Previously called helper)
 
 * **Data Preprocessing**
 
