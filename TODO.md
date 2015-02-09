@@ -1,6 +1,8 @@
 # python-ml TODO
 
-__
+___
+
+### Note: Refer to [PEP8](https://www.python.org/dev/peps/pep-0008/) for naming conventions.
 
 ## Package Directory:
 
