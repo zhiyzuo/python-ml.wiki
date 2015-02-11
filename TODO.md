@@ -42,3 +42,12 @@ See [utils](https://github.com/zhiyzuo/python-ml/tree/master/pyml/utils) for mor
 
     See [exceptions.py](https://github.com/zhiyzuo/python-ml/blob/master/pyml/helpers/exceptions.py). Error class defines all the Error types that can be raised.
 
+___
+
+## Examples
+
+Test files should be using the following code:
+
+    if __name__ == "__main__":
+    # here goes test codes
+
