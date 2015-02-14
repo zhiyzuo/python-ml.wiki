@@ -4,6 +4,15 @@ ___
 
 *Note: Refer to [PEP8](https://www.python.org/dev/peps/pep-0008/) for naming conventions.*
 
+___
+
+## Right away:
+
+* Modify each `__init__.py` to match the current directory structure.
+
+* Add `# -*- coding: utf-8 -*-` to every .py file. Refer to [PEP263](https://www.python.org/dev/peps/pep-0263/) for more details.
+
+___
 ## Package Directory:
 
 This means file organization and choice of algorithms to include.
