@@ -8,9 +8,10 @@ ___
 
 ## Right away:
 
-* Modify each `__init__.py` to match the current directory structure.
+* Understand the "official" way to [import/manage package](https://docs.python.org/2/tutorial/modules.html#packages).
+* ~~Modify each `__init__.py` to match the current directory structure.~~
 
-* Add `# -*- coding: utf-8 -*-` to every .py file. Refer to [PEP263](https://www.python.org/dev/peps/pep-0263/) for more details.
+* ~~Add `# -*- coding: utf-8 -*-` to every .py file. Refer to [PEP263](https://www.python.org/dev/peps/pep-0263/) for more details.~~
 
 ___
 ## Package Directory:
